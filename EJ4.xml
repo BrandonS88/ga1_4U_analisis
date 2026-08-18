@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<catalogo>
+    <!-- Ejemplo 1: -->
+     <producto>
+        <nombre>Smartphone XYZ</nombre>
+        <descripcion>Un smartphone avanzado con excelentes caracteristicas</descripcion>
+        <precio>499.99</precio>
+        <caracteristicas>
+            <caracteristica nombre="Pantalla">5.5 pulgadas</caracteristica>
+            <caracteristica nombre="Procesador">Snapdragon 855</caracteristica>
+            <caracteristica nombre="Memoria RAM">6 GB</caracteristica>
+        </caracteristicas>
+    </producto>
+
+    <!-- Ejemplo 2: -->
+    <producto>
+        <nombre>Tablet ABC</nombre>
+        <descripcion>Una tablet versatil para el trabajo y el entretenimiento</descripcion>
+        <precio>299.99</precio>
+        <caracteristicas>
+            <caracteristica nombre="Pantalla">10.1 pulgadas</caracteristica>
+            <caracteristica nombre="Procesador">Intel Core i5</caracteristica>
+            <caracteristica nombre="Memoria interna">128 GB</caracteristica>
+            <caracteristica nombre="Sistema operativo">Android 10</caracteristica>
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 1 -->
+    <producto>
+        <nombre>Lenovo IdeaPad Slim 3i</nombre>
+        <descripcion>Laptop para trabajo y estudio con procesador Intel Core i5 y almacenamiento SSD.</descripcion>
+        <precio>5101.00</precio>
+        <caracteristicas>
+            <caracteristica nombre="Procesador">Intel Core i5-1334U</caracteristica>
+            <caracteristica nombre="Memoria RAM">8 GB</caracteristica>
+            <caracteristica nombre="Almacenamiento">512 GB SSD</caracteristica>
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 2: -->
+    <producto>
+        <nombre>Dell Laptop Touch </nombre>
+        <descripcion>Laptop Dell con pantalla Full HD y almacenamiento SSD para uso diario.</descripcion>
+        <precio>5301.00</precio>
+        <caracteristicas>
+            <caracteristica nombre="Procesador">Intel Core i5-1334U</caracteristica>
+            <caracteristica nombre="Memoria RAM">8 GB DDR5</caracteristica>
+            <caracteristica nombre="Pantalla">15.6 pulgadas Full HD</caracteristica>
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 3: -->
+    <producto>
+        <nombre>HP OmniBook 5</nombre>
+        <descripcion>Laptop HP con pantalla de alta resolución y almacenamiento SSD.</descripcion>
+        <precio>5869.00</precio>
+        <caracteristicas>
+            <caracteristica nombre="Procesador">Intel Core i5-1334U</caracteristica>
+            <caracteristica nombre="Memoria RAM">8 GB</caracteristica>
+            <caracteristica nombre="Pantalla">16 pulgadas 2K</caracteristica>
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 4: -->
+    <producto>
+        <nombre>Lenovo IdeaPad Slim 3 </nombre>
+        <descripcion>Laptop Lenovo diseñada para productividad con procesador Intel Core i5 y SSD.</descripcion>
+        <precio>6215.00</precio>
+        <caracteristicas>
+            <caracteristica nombre="Procesador">Intel Core i5-13420H</caracteristica>
+            <caracteristica nombre="Memoria RAM">16 GB DDR5</caracteristica>
+            <caracteristica nombre="Almacenamiento">512 GB SSD M.2</caracteristica>
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 5: -->
+    <producto>
+        <nombre>Monitor AOC </nombre>
+        <descripcion>Monitor LED para entretenimiento y videojuegos con panel IPS de alta frecuencia.</descripcion>
+        <precio>1115.00</precio>
+        <caracteristicas>
+            <caracteristica nombre="Pantalla">27 pulgadas</caracteristica>
+            <caracteristica nombre="Resolución">1920 x 1080 Full HD</caracteristica>
+            <caracteristica nombre="Frecuencia">180 Hz</caracteristica>
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 6: -->
+    <producto>
+        <nombre>Canon G1130</nombre>
+        <descripcion>Impresora de inyección de tinta con sistema de tinta continua para impresión a color.</descripcion>
+        <precio>1568.00</precio>
+        <caracteristicas>
+            <caracteristica nombre="Tipo">Impresora Inkjet</caracteristica>
+            <caracteristica nombre="Velocidad negro">11 IPM</caracteristica>
+            <caracteristica nombre="Velocidad color">6 IPM</caracteristica>
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 7: -->
+    <producto>
+        <nombre>Lenovo IdeaPad FLEX 5 </nombre>
+        <descripcion>Laptop convertible 2 en 1 con pantalla táctil para trabajo y entretenimiento.</descripcion>
+        <precio>4703.00</precio>
+        <caracteristicas>
+            <caracteristica nombre="Procesador">Intel Core i5-1235U</caracteristica>
+            <caracteristica nombre="Almacenamiento">512 GB SSD</caracteristica>
+            <caracteristica nombre="Pantalla">14 pulgadas 1920 x 1200 Touchscreen</caracteristica>
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 8: -->
+    <producto>
+        <nombre>MSI GF63 Thin </nombre>
+        <descripcion>Laptop gaming con procesador Intel Core i5 y tarjeta gráfica NVIDIA GeForce GTX 1650.</descripcion>
+        <precio>7941.00</precio>
+        <caracteristicas>
+            <caracteristica nombre="Procesador">Intel Core i5-9300H</caracteristica>
+            <caracteristica nombre="Memoria RAM">8 GB</caracteristica>
+            <caracteristica nombre="Tarjeta gráfica">NVIDIA GeForce GTX 1650 4 GB</caracteristica>
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 9: -->
+    <producto>
+        <nombre>Dell Latitude </nombre>
+        <descripcion>Laptop empresarial renovada con buena capacidad de memoria y almacenamiento SSD.</descripcion>
+        <precio>4238.00</precio>
+        <caracteristicas>
+            <caracteristica nombre="Procesador">Intel Core i5-1235U</caracteristica>
+            <caracteristica nombre="Memoria RAM">16 GB</caracteristica>
+            <caracteristica nombre="Almacenamiento">256 GB SSD</caracteristica>
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 10: -->
+    <producto>
+        <nombre>HP 15-fd0059la</nombre>
+        <descripcion>Laptop HP para trabajo y estudio con memoria RAM de alta capacidad y almacenamiento SSD.</descripcion>
+        <precio>5408.00</precio>
+        <caracteristicas>
+            <caracteristica nombre="Procesador">Intel Core i5-1235U</caracteristica>
+            <caracteristica nombre="Memoria RAM">16 GB</caracteristica>
+            <caracteristica nombre="Almacenamiento">512 GB SSD</caracteristica>
+        </caracteristicas>
+    </producto>
+
+</catalogo>

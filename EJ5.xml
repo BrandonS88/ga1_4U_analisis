@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<empleados>
+    <!-- Ejemplo 1-->
+    <empleado>
+        <nombre>Ana</nombre>
+        <apellido>Garcia</apellido>
+        <edad>30</edad>
+        <departamento>Ventas</departamento>
+        <cargo>Ejecutivo de ventas</cargo>
+    </empleado>
+
+    <!-- Ejemplo 2-->
+    <empleado>
+        <nombre>Luis</nombre>
+        <apellido>Rodriguez</apellido>
+        <edad>45</edad>
+        <departamento>Finanzas</departamento>
+        <cargo>Analista financiero</cargo>
+    </empleado>
+
+    <!-- Ejemplo 3-->
+    <empleado>
+        <nombre>Maria</nombre>
+        <apellido>López</apellido>
+        <edad>28</edad>
+        <departamento>Marketing</departamento>
+        <cargo>Especialista en redes sociales</cargo>
+    </empleado>
+
+    <!-- Ejercicio 1-->
+    <empleado>
+        <nombre>Carlos</nombre>
+        <apellido>Pirir</apellido>
+        <edad>17</edad>
+        <departamento>Marketing</departamento>
+        <cargo>Especialista en bailes de tik tok</cargo>
+    </empleado>
+
+    <!-- Ejercicio 2-->
+    <empleado>
+        <nombre>Sara</nombre>
+        <apellido>Tipáz</apellido>
+        <edad>19</edad>
+        <departamento>Finanzas</departamento>
+        <cargo>Especialista en ver dinero de expo</cargo>
+    </empleado>
+
+    <!-- Ejercicio 3-->
+    <empleado>
+        <nombre>Valentino</nombre>
+        <apellido>Solorzano</apellido>
+        <edad>17</edad>
+        <departamento>Programador</departamento>
+        <cargo>Especialista en programar juegos de dudosa procedencia</cargo>
+    </empleado>
+</empleados>
